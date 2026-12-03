@@ -1,6 +1,8 @@
 # Library_Loan_System
 
-A simple library loan system implemented in C# (.NET 8) using object-oriented programming and SOLID principles.
+I built this small C# (.NET 8) console app to show how basic object-oriented design and SOLID principles work in practice. The library example keeps book storage and search in a repository and borrowing rules in a separate service.
+
+Feel free to use this example as you learn. I hope it helps these ideas make a bit more sense.
 
 ## Features
 
